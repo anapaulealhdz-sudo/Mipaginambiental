@@ -1,0 +1,232 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Segoe UI;
+    line-height: 1.6;
+    color: #333;
+}
+
+header{
+    background-color: olivedrab;
+    padding: 1rem 2rem;
+    position: fixed;
+    width: 100%;
+    top: 0;
+    z-index: 1000;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+.logo {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: white;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 2rem;
+}
+
+nav a {
+    text-decoration: none;
+    color: white;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+nav a:hover {
+    color: #ffea04;
+}
+
+#Inicio {
+    background: linear-gradient(rgba(0,0,0, 0.5), rgba(0,0,0, 0.5)), url('Fondo.jpg') no-repeat center center/cover;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    text-align: center;
+    padding: 2rem;
+}
+  
+
+
+#Inicio h1 {
+    font-size: 3rem;
+    margin-bottom: 1rem;
+}
+
+#Inicio p {
+    font-size: 1.5rem;
+    margin-bottom: 2rem;
+}
+
+.cta-button {
+    background-color: chartreuse;
+    color: #333;
+    padding: 0.75rem 1.5rem;
+    border: none;
+    border-radius: 5px;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.cta-button:hover {
+    transform: scale(1.1);
+    background-color: #f5f5f5;
+}
+
+#Acercade {
+    padding: 5rem 2rem;
+    background-color: f5f5f5;
+}
+
+#Acercade h2 {
+    text-align: center;
+    margin-bottom: 3rem;
+    font-size: 2.5rem;
+    color: darkgreen;
+}
+
+.Acercade-card {
+    height: 50vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+
+.Acercade-card img {
+    width: 100%;
+    max-width: 450px;
+    border-radius: 10px;
+    margin-bottom: 1rem;
+}
+
+.Acercade-card{
+   background-color: rgb(63, 119, 51);
+    min-height: auto;
+    padding: 4rem 2rem;
+
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.Acercade-card {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+    justify-content: center;
+    text-align: center;
+}
+
+.Acercade-card h3 {
+    color: rgb(3, 28, 47);
+    font-size: 50px;
+    max-width: 800px;
+    margin: auto;
+    background-color: rgba(255, 255, 255, 0.929);
+}
+
+.Acercade-card p{
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  text-align: center;
+  color: rgba(255, 255, 255, 0.929);
+font-size: 20px;
+max-width: 600px;
+margin: 0 auto;
+}
+
+ img {
+    width: 100%;
+    max-width: 450px;
+    border-radius: 10px;
+    margin-bottom: 1rem;
+ font-size: 0%;
+   cursor: pointer;
+   transition: background-color 0.3s ease;
+   height: 300px;
+}
+
+#Proyectos {
+    padding: 5rem 2rem;
+    background-color: f5f5f5;
+}
+
+.Proyectos-grid {
+    display: grid;
+    gap: 2rem;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+}
+
+
+.Proyectos-grid h3{
+   text-align: justify;
+    margin-bottom: 3rem;
+    font-size: 2.1rem;
+    color: goldenrod;
+    }
+
+    .Proyectos-grid p {
+        text-align: center;
+        margin-bottom: 3rem;
+        font-size: 1.2rem;
+        color: rgb(3, 28, 47);
+    }
+
+    #Chipinque {
+    padding: 4rem 2rem;
+    background-color: #b1f8b1; /* verde claro para diferenciar */
+    text-align: center;
+}
+
+#Chipinque h2 {
+    font-size: 2.5rem;
+    color: darkgreen;
+    margin-bottom: 2rem;
+}
+
+#Chipinque img {
+    display: block;
+    margin: 1rem auto;
+   
+}
+
+    #Chipinque p {
+       text-align: justify;
+        margin-bottom: 3rem;
+        font-size: 1.5rem;
+        color: rgb(0, 4, 7);
+   
+   
+    }
+    
+    
+
+
+
+
+
+
